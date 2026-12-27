@@ -68,6 +68,7 @@ Whether you're building a YouTube channel, growing on TikTok, writing newsletter
 - [Grammarly](https://www.grammarly.com/) — AI writing assistant for grammar, clarity, and tone.
 - [Notion](https://www.notion.so/) — All-in-one workspace for notes, docs, and content planning.
 - [Google Docs](https://docs.google.com/) — Collaborative writing with real-time editing.
+- [Take Dictation](https://takedictation.com/) — On-device English dictation for drafting into Mac apps, on Apple silicon with macOS 26 or later.
 
 ### Copywriting Frameworks
 - **AIDA** — Attention, Interest, Desire, Action. Classic direct response formula.
